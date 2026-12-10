@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Murilo 👋
 
-<!--
-**murilotavares0-hub/murilotavares0-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas** em Campina Grande-PB,
+apaixonado por criar **sites e landing pages** que geram resultado.
 
-Here are some ideas to get you started:
+Também atuo há 5 anos no mercado imobiliário, gerenciando tráfego pago e
+projetos online. Por isso, meus sites são pensados para **converter visitante em cliente**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias
+React · JavaScript · HTML/CSS · Supabase · Cloudflare · Meta Ads
+
+### 🚀 Projetos
+- **Site pessoal de corretor**: landing page de marca pessoal (em breve aqui)
+- **CRM imobiliário**: sistema de gestão de leads para corretores (privado)
+- **Landing pages para clientes**: em breve
